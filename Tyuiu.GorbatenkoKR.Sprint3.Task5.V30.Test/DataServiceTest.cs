@@ -15,7 +15,7 @@ namespace Tyuiu.GorbatenkoKR.Sprint3.Task5.V30.Test
             int startValue2 = 1;
             int stopValue2 = 11;
 
-            double wait = 68;
+            double wait = 132;
 
             double res = ds.GetSumSumSeries(x, startValue1, startValue2, stopValue1, stopValue2);
 
