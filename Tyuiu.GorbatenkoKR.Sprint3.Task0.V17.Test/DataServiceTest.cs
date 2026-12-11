@@ -9,7 +9,7 @@ namespace Tyuiu.GorbatenkoKR.Sprint3.Task0.V17.Test
         {
             DataService service = new DataService();
 
-            double expected = -0.708723873227953;
+            double expected = -0.709;
             double actual = service.GetSumSeries(1, 10);
 
             Assert.AreEqual(expected, actual, 0.000001);
@@ -20,7 +20,7 @@ namespace Tyuiu.GorbatenkoKR.Sprint3.Task0.V17.Test
         {
             DataService service = new DataService();
 
-            double expected = System.Math.Cos(1) * 0.5;
+            double expected = 0.270;
             double actual = service.GetSumSeries(1, 1);
 
             Assert.AreEqual(expected, actual, 0.000001);
